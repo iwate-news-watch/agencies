@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-03",
+ "first_run": false,
+ "last_fetched": "15:07",
+ "organizations": [
+  {
+   "errors": [],
+   "name": "盛岡地方気象台",
+   "new": [
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "「11月下旬の岩手県気象旬報」(PDF:220KB)",
+     "url": "https://www.data.jma.go.jp/morioka/pdf/junpou/junpou202611_3.pdf"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手労働局",
+   "new": [
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "令和9年3月新規大学等卒業予定者の就職内定状況(令和8年10月末日現在)",
+     "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/redirect/daigakutou0810_00003.html"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "岩手県内の一般職業紹介状況(令和8年10月分)について",
+     "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/news_topics/houdou/iwate_ippansyokugyousyoukaijoukyou_R0810.html"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "ハローワークのマッチング機能に関する業務の評価・改善の取組(令和7年度)について公表します",
+     "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/news_topics/houdou/hellowork_matching_sougouhyouka_2025.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手河川国道事務所",
+   "new": [
+    {
+     "date": "2026-12-02",
+     "fetched_at": "15:07",
+     "title": "道路の工事進捗状況(写真)を更新しました",
+     "url": "https://www.thr.mlit.go.jp/iwate/jimusho/kouji_jouhou/douro/index.htm"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "盛岡財務事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "北上川ダム統合管理事務所",
+   "new": [
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "「御所湖の清流を守るポスター」の表彰式を行います ~ポスター募集を始めて今年で26回目の開催~",
+     "url": "https://www.thr.mlit.go.jp/Bumon/kisya/kisyah/images/109701_1.pdf"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "三陸国道事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "南三陸沿岸国道事務所",
+   "new": [
+    {
+     "date": "2026-12-02",
+     "fetched_at": "15:07",
+     "title": "釜石自動車道 緊急通行止めのお知らせ2(12/4)",
+     "url": "https://www.thr.mlit.go.jp/minamisanriku/kisha/pdf/261204_2.pdf"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "釜石自動車道 緊急通行止めのお知らせ1(12/4)",
+     "url": "https://www.thr.mlit.go.jp/minamisanriku/kisha/pdf/261204.pdf"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "冬タイヤ装着率は91%! ~第4回冬タイヤ装着率調査~",
+     "url": "https://www.thr.mlit.go.jp/minamisanriku/kisha/pdf/261201.pdf"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "東北農政局（東北6県）",
+   "new": [
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "農業スポットワーク推進セミナーの開催について",
+     "url": "https://www.maff.go.jp/tohoku/press/keiei/sien/261201.html"
+    },
+    {
+     "date": "2026-11-30",
+     "fetched_at": "15:07",
+     "title": "野菜の入荷量と卸売価格の見通し(令和8年12月 仙台市中央卸売市場)",
+     "url": "https://www.maff.go.jp/tohoku/press/tokusan/261130.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "日本銀行盛岡事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手大学",
+   "new": [
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "令和9年度岩手大学学校推薦型選抜合格発表について",
+     "url": "https://www.iwate-u.ac.jp/info/admission/2026/12/008192.html"
+    },
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "【開催案内】学校安全学シンポジウム2026―教職員に求められるノンテクニカルスキルの探究―",
+     "url": "https://www.iwate-u.ac.jp/info/event/2026/12/008194.html"
+    },
+    {
+     "date": "2026-12-02",
+     "fetched_at": "15:07",
+     "title": "ペンギンにやさしい麻酔法を開発――検査時の負担を減らし、速やかな回復を目指す",
+     "url": "https://www.iwate-u.ac.jp/cat-research/2026/12/008189.html"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "【展覧会】 岩手大学コレクション 複製写真が伝えた西洋美術の世界 野島康三と『白樺』の時代（陸前高田市立博物館）",
+     "url": "https://www.iwate-u.ac.jp/info/event/2026/12/008126.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手県立大学",
+   "new": [
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "令和8年度データサイエンス・AI実践塾 (土曜日)",
+     "url": "https://www.iwate-pu.ac.jp/aiina/events/pg-2428"
+    },
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "令和8年度第2回障がいのある子どもと家族のケア研修会 (日曜日)",
+     "url": "https://www.iwate-pu.ac.jp/aiina/events/pg-2424"
+    },
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "令和8年度糖尿病等生活習慣病予防健康相談 (土曜日)",
+     "url": "https://www.iwate-pu.ac.jp/aiina/events/pg-2423"
+    },
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "令和8年度管理栄養士国家試験受験準備講座 (土曜日)",
+     "url": "https://www.iwate-pu.ac.jp/aiina/events/pg-2422"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手医科大学",
+   "new": [
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "岩手医科大学報第568号(2026年11月号)発行のお知らせ",
+     "url": "https://www.iwate-med.ac.jp/news/n1-information/post-85473/"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "ラスカー賞を受賞した本学客員教授の服部 有宏先生による記念講演が行われました",
+     "url": "https://www.iwate-med.ac.jp/topics/t2-event/2611-kouhou/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "盛岡大学",
+   "new": [
+    {
+     "date": "2026-12-02",
+     "fetched_at": "15:07",
+     "title": "短期大学部 第21回「美術専攻ゼミ展」開催のご案内",
+     "url": "https://morioka-u.ac.jp/information/info-1731/"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "「こども性暴力防止法施行に伴う実習等の取扱いについて」",
+     "url": "https://morioka-u.ac.jp/information/info-1723/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "いわて富士大学",
+   "new": [
+    {
+     "date": "2026-12-02",
+     "fetched_at": "15:07",
+     "title": "東北地区大学サッカー新人大会優勝！全国大会出場！！",
+     "url": "https://www.fuji-u.ac.jp/uncategorized/5708/"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "令和８年度 経営法学科専門演習発表会が開催されました",
+     "url": "https://www.fuji-u.ac.jp/cat01/5624/"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "総合型選抜入試Ⅲ期 合格発表",
+     "url": "https://www.fuji-u.ac.jp/cat06/5656/"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "学校推薦型選抜入試Ⅰ期（指定校） 合格発表",
+     "url": "https://www.fuji-u.ac.jp/cat06/5660/"
+    },
+    {
+     "date": "2026-12-01",
+     "fetched_at": "15:07",
+     "title": "学校推薦型選抜入試Ⅰ期（公募） 合格発表",
+     "url": "https://www.fuji-u.ac.jp/cat06/5653/"
+    },
+    {
+     "date": "2026-11-30",
+     "fetched_at": "15:07",
+     "title": "キャンパス内にモバイルバッテリースタンドを設置しました！",
+     "url": "https://www.fuji-u.ac.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/5644/"
+    },
+    {
+     "date": "2026-11-30",
+     "fetched_at": "15:07",
+     "title": "富士大学女子ソフトボール部が東北の中学生を指導！MIRAI東北ブロック講習会を開催",
+     "url": "https://www.fuji-u.ac.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/5678/"
+    },
+    {
+     "date": "2026-11-30",
+     "fetched_at": "15:07",
+     "title": "富士大学柔道部のOB有志による総会を開催しました",
+     "url": "https://www.fuji-u.ac.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/5672/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [
+    "https://www.miz.nao.ac.jp/content/news/topics.html: ConnectTimeout: HTTPSConnectionPool(host='www.miz.nao.ac.jp', port=443): Max retries exceeded with url: /content/news/topics.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.miz.nao.ac.jp', port=443) at 0x7af945ef8a10>, 'Connection to",
+    "https://www.miz.nao.ac.jp/content/news/announce.1.html: ConnectTimeout: HTTPSConnectionPool(host='www.miz.nao.ac.jp', port=443): Max retries exceeded with url: /content/news/announce.1.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.miz.nao.ac.jp', port=443) at 0x7af945abaea0>, 'Conne"
+   ],
+   "name": "国立天文台 水沢VLBI観測所",
+   "new": [],
+   "record_only": false,
+   "status": "error"
+  },
+  {
+   "errors": [],
+   "name": "東京大学 国際沿岸海洋研究センター",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "いわてアグリベンチャーネット",
+   "new": [
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "《宮古》「野菜・花き・畑わさび」の新規栽培希望者向け相談会を開します！",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/miyako/2010759/2013136.html"
+    },
+    {
+     "date": "2026-12-03",
+     "fetched_at": "15:07",
+     "title": "《二戸》 第2回「白銀のひかり」栽培研修会を開催しました！",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/ninohe/genchi/2013133.html"
+    },
+    {
+     "date": "2026-12-02",
+     "fetched_at": "15:07",
+     "title": "《二戸》郷土料理技術向上研修が開催されました。",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/ninohe/genchi/2013114.html"
+    },
+    {
+     "date": "2026-11-30",
+     "fetched_at": "15:07",
+     "title": "《二戸》新規就農者が農業経営の実践を学びました ～ 第2回新規就農者経営能力向上研修会 ～",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/ninohe/genchi/2013130.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手県水産技術センター",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  }
+ ]
+}
