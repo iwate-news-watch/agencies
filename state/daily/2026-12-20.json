@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-20",
+ "first_run": false,
+ "last_fetched": "08:30",
+ "organizations": [
+  {
+   "errors": [],
+   "name": "盛岡地方気象台",
+   "new": [
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "00時15分に発表した北海道・三陸沖後発地震注意情報について",
+     "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html"
+    },
+    {
+     "date": "2026-12-19",
+     "fetched_at": "08:30",
+     "title": "21時55分頃の北海道東方沖の地震について",
+     "url": "https://www.jma.go.jp/jma/press/2612/19a/202612190000.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "新たな防災気象情報に関するアンケート調査等の結果について",
+     "url": "https://www.jma.go.jp/jma/press/2612/16a/press_20261216.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "「岩手県月間地震概況2026年11月分(PDF:2137KB)」",
+     "url": "https://www.data.jma.go.jp/morioka/jishin/gekkangaikyo/2026/gekkangaikyo11.pdf"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手労働局",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "岩手県における障害者雇用状況の集計結果を公表します(令和8年6月1日現在)",
+     "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/news_topics/houdou/kounennreisyakoyouzyoukyouhoukoku_2025_00002.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "岩手県における「高年齢者雇用状況報告」の集計結果を公表します(令和8年6月1日現在)",
+     "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/news_topics/houdou/kounennreisyakoyouzyoukyouhoukoku_2026_00001.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "ハローワーク北上が移転します",
+     "url": "https://jsite.mhlw.go.jp/iwate-roudoukyoku/redirect/iten0307_00001.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手河川国道事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "盛岡財務事務所",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "「財務行政へのご意見・ご要望の受付」の一時停止と再開のお知らせ",
+     "url": "https://lfb.mof.go.jp/tohoku/koho/pageth_cnt_20261217002.html"
+    },
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "金融犯罪被害防止講座(令和8年度 大船渡保育園子育て支援センターひだまり 大人向け講習会ひだまり+1)の開催について",
+     "url": "https://lfb.mof.go.jp/tohoku/morioka/rizai/moririz_261204-1.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "北上川ダム統合管理事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "三陸国道事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "南三陸沿岸国道事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "東北農政局（東北6県）",
+   "new": [
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "令和8年度東北農政局「ディスカバー農山漁村の宝」の選定結果について",
+     "url": "https://www.maff.go.jp/tohoku/press/nouson/nousonsinkou/261216.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "日本銀行盛岡事務所",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手大学",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "令和９年４月入学者向けの日本学生支援機構奨学金第一種奨学金の返還免除内定制度の申請について",
+     "url": "https://www.iwate-u.ac.jp/info/news/2026/12/008231.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "岩手大学獣医学部長の決定について",
+     "url": "https://www.iwate-u.ac.jp/info/news/2026/12/008248.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "【日本学生支援機構奨学金】令和８年度大学院第一種奨学金返還免除申請について",
+     "url": "https://www.iwate-u.ac.jp/info/news/2026/12/008247.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "【開催案内】平泉文化セミナー第89回例会",
+     "url": "https://www.iwate-u.ac.jp/info/event/2026/12/008245.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "機械知能航空クラス1年の飯井咲希恵さんが、学生アイデアファクトリー2026 ファイナルプレゼンテーションにて株式会社インセプタム賞を受賞",
+     "url": "https://www.iwate-u.ac.jp/info/news/2026/12/008246.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "【開催案内】いわてアグリフロンティアスクール アドオンプログラム「スマート農業・DX実践講座」",
+     "url": "https://www.iwate-u.ac.jp/info/event/2026/12/008242.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "連合農学研究科生物資源科学専攻3年の塩谷直弘さんが、東北植物学会奨励賞を受賞",
+     "url": "https://www.iwate-u.ac.jp/info/news/2026/12/008243.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "令和９年度イーハトーヴ協創パートナープログラムの募集について（ご案内）",
+     "url": "https://www.iwate-u.ac.jp/info/career/2026/12/008244.html"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "08:30",
+     "title": "高齢ラット・マウスの松果体にみられる自然発生病変を詳しく解析",
+     "url": "https://www.iwate-u.ac.jp/cat-research/2026/12/008239.html"
+    },
+    {
+     "date": "2026-12-14",
+     "fetched_at": "08:30",
+     "title": "小中高大連携型 「科学者の卵養成講座」 （岩手大学実施：がんだい日曜サイエンスラボ）研究発表会開催",
+     "url": "https://www.iwate-u.ac.jp/info/event/2026/12/008237.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手県立大学",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "総合政策学部・宇佐美誠史教授が会長を務める「雫石町地域公共交通活性化協議会」の取組が国土交通大臣の表彰を受けました",
+     "url": "https://www.iwate-pu.ac.jp/research/overview/achievements/pg-2434"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "看護学部 地域看護学講座 地域保健看護学・在宅看護学分野 教員募集(助教)",
+     "url": "https://www.iwate-pu.ac.jp/information/recruit/faculty/nursing/pg-2442"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "08:30",
+     "title": "令和9年2月6日(土曜日)・7日(日曜日)に県大キャリアセミナー(合同説明会)・春を開催します",
+     "url": "https://www.iwate-pu.ac.jp/news/pl-event/pg-2441"
+    },
+    {
+     "date": "2026-12-15",
+     "fetched_at": "08:30",
+     "title": "令和8年度学位記授与式及び学位記伝達式(滝沢キャンパス)について",
+     "url": "https://www.iwate-pu.ac.jp/news/pl-event/pg-2439"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手医科大学",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "石井優先生(全国医学部長病院長会議会長、大阪大学大学院医学研究科長・医学部長・教授)による特別講演会を開催しました",
+     "url": "https://www.iwate-med.ac.jp/topics/t2-event/post-86308/"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "研究倫理審査に関する調査結果の公表",
+     "url": "https://www.iwate-med.ac.jp/news/n1-information/post-86343/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "エフエム岩手「いのちから」のお知らせ(12月20日、27日放送分)",
+     "url": "https://www.iwate-med.ac.jp/news/n2-media/261214-radio/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "【開催報告】2026年度 医歯薬総合研究所 第1回研修会「子どものすこやかな育ちを守る ~災害、発達、アタッチメント~」",
+     "url": "https://www.iwate-med.ac.jp/topics/t2-event/26121601-kenkyujosei/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "盛岡大学",
+   "new": [
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "イベント 盛岡大学吹奏楽部「第40回定期演奏会」開催のお知らせ",
+     "url": "https://morioka-u.ac.jp/information/info-1750/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "令和9年度盛岡大学短期大学部総合型選抜(併願制)の合格発表について",
+     "url": "https://morioka-u.ac.jp/information/info-1749/"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "令和9年度盛岡大学文学部総合型選抜(併願制)および栄養科学部総合型選抜(自己推薦)の合格発表について",
+     "url": "https://morioka-u.ac.jp/information/info-1748/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "いわて富士大学",
+   "new": [
+    {
+     "date": "2026-12-15",
+     "fetched_at": "08:30",
+     "title": "男子バスケットボール部が全日本大学バスケットボール選手権大会に出場！",
+     "url": "https://www.fuji-u.ac.jp/%e3%82%b5%e3%83%bc%e3%82%af%e3%83%ab/5868/"
+    },
+    {
+     "date": "2026-12-14",
+     "fetched_at": "08:30",
+     "title": "国際フェア in 花巻 2026 に本学留学生が参加しました",
+     "url": "https://www.fuji-u.ac.jp/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/5842/"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [
+    "https://www.miz.nao.ac.jp/content/news/topics.html: ConnectTimeout: HTTPSConnectionPool(host='www.miz.nao.ac.jp', port=443): Max retries exceeded with url: /content/news/topics.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.miz.nao.ac.jp', port=443) at 0x7f56dc096060>, 'Connection to",
+    "https://www.miz.nao.ac.jp/content/news/announce.1.html: ConnectTimeout: HTTPSConnectionPool(host='www.miz.nao.ac.jp', port=443): Max retries exceeded with url: /content/news/announce.1.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.miz.nao.ac.jp', port=443) at 0x7f56db6b6fc0>, 'Conne"
+   ],
+   "name": "国立天文台 水沢VLBI観測所",
+   "new": [],
+   "record_only": false,
+   "status": "error"
+  },
+  {
+   "errors": [],
+   "name": "東京大学 国際沿岸海洋研究センター",
+   "new": [],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "いわてアグリベンチャーネット",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "fetched_at": "08:30",
+     "title": "《八幡平》盛岡地方「岩手県食の匠」交流会を開催 しました",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/hachimantai/genchi/2013171.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "《宮古》人物紹介『宮古市の果樹振興に取り組む若手職員 山田樹さん』",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/miyako/sanchi/2013173.html"
+    },
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "《宮古》日頃の疑問は『畜産指導会』で",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/local/miyako/genchi/2013170.html"
+    },
+    {
+     "date": "2026-12-16",
+     "fetched_at": "08:30",
+     "title": "農薬登録情報R8-4（使用制限のかかるもの：アクチノールB乳剤）（令和8年12月16日発表）",
+     "url": "https://www.pref.iwate.jp/agri/i-agri/boujo/2000903/2013128.html"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  },
+  {
+   "errors": [],
+   "name": "岩手県水産技術センター",
+   "new": [
+    {
+     "date": "2026-12-17",
+     "fetched_at": "08:30",
+     "title": "ニュースNo122（令和8年度水産加工勉強会の開催について）",
+     "url": "https://www2.suigi.pref.iwate.jp/info/20261217news"
+    }
+   ],
+   "record_only": false,
+   "status": "ok"
+  }
+ ]
+}
